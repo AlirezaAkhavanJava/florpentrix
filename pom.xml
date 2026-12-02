@@ -8,27 +8,21 @@
         <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
+
+
     <groupId>com.alireza</groupId>
     <artifactId>Florpentrix</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>Florpentrix</name>
     <description>Florpentrix</description>
-    <url/>
-    <licenses>
-        <license/>
-    </licenses>
-    <developers>
-        <developer/>
-    </developers>
-    <scm>
-        <connection/>
-        <developerConnection/>
-        <tag/>
-        <url/>
-    </scm>
+
+
+
     <properties>
         <java.version>25</java.version>
     </properties>
+
+
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
