@@ -18,6 +18,6 @@ public class UserAccountDetailsService implements UserDetailsService {
     @Override
     public @NonNull UserDetails loadUserByUsername(@NonNull String email) throws UsernameNotFoundException {
         UserAccount userAccount = repository.findByEmail(email).orElseThrow(() -> new UsernameNotFoundException(email));
-        return new UserPrincipal(userAccount);
+        return new AppUserUserDetails(userAccount);
     }
 }

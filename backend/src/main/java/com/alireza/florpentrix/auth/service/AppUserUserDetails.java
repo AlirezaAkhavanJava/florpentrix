@@ -11,12 +11,12 @@ import java.util.Collection;
 import java.util.stream.Collectors;
 
 @RequiredArgsConstructor
-public class UserPrincipal implements UserDetails {
+public class AppUserUserDetails implements UserDetails {
 
     private final UserAccount user;
 
     @Override
-    public @Nonnull Collection<? extends GrantedAuthority> getAuthorities() {
+    public @Nonnull Collection<GrantedAuthority> getAuthorities() {
         return user.getRoles().stream().map(SimpleGrantedAuthority::new).collect(Collectors.toSet());
     }
 

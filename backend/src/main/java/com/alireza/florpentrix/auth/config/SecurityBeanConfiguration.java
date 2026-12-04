@@ -16,12 +16,11 @@ public class SecurityBeanConfiguration {
     }
 
     @Bean
-    public DaoAuthenticationProvider authenticationProvider(
-            UserAccountDetailsService service,
-            PasswordEncoder passwordEncoder
-    ) {
+    public DaoAuthenticationProvider authenticationProvider(UserAccountDetailsService service, PasswordEncoder passwordEncoder) {
+
         DaoAuthenticationProvider daoAuthenticationProvider = new DaoAuthenticationProvider(service);
         daoAuthenticationProvider.setPasswordEncoder(passwordEncoder);
         return daoAuthenticationProvider;
+
     }
 }
